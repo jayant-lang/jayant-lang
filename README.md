@@ -1,35 +1,37 @@
+
 <div align="center">
 
 # `> jayant@github:~$ whoami`
 # ⚡ JAYANT TYAGI ⚡
-`[ CYBERSECURITY • CSE • BUILDER • LEARNER ]`
+`[ CYBERSECURITY • AI ENGINEERING • SYSTEMS • BUILDER ]`
 
 <br/>
 
-> *`> Ethical Hacking in Progress...`*  
-> *`> Building Security Tools...`*  
-> *`> Exploring AI & Automation...`*
+> *`> Engineering AI-Powered Systems...`*  
+> *`> Building Security & Intelligence Tools...`*  
+> *`> Exploring Autonomous Agents & Systems...`*
 
 </div>
 
 <br/>
 
-| <code>&gt; whoami</code> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🔴 🟡 🟢 | <code>&gt; currently()</code> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🔴 🟡 🟢 |
+| <code>&gt; whoami</code> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🔴 🟡 🟢 | <code>&gt; currently()</code> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🔴 🟡 🟢 |
 | :--- | :--- |
-| <br/><code><b>&gt; Identity</b></code><br/>• <b>Name:</b> Jayant Tyagi<br/>• <b>Role:</b> B.Tech CSE (IoT) \| 3rd Year, 5th Sem<br/>• <b>Institute:</b> RKGIT, Ghaziabad<br/>• <b>Focus:</b> Cybersecurity &amp; Ethical Hacking<br/>• <b>Status:</b> Builder \| Learner \| Problem Solver<br/>• <b>Origin:</b> Uttar Pradesh, India<br/><br/><code><b>&gt; Philosophy</b></code><br/>💡 <em>"Exploring, Building and Securing a Better Digital World."</em> █<br/><br/> | <br/><code><b>&gt; Directives</b></code><br/>📖 <b>Learning:</b> &nbsp;→ Advanced Offensive Security<br/>⚙️ <b>Building:</b> &nbsp;&nbsp;→ Security Projects &amp; AI Tools<br/>📡 <b>Exploring:</b> → Cloud, IoT &amp; Automation<br/>🎯 <b>Preparing:</b> → Certifications &amp; CTFs<br/><br/><code><b>&gt; Target</b></code><br/>🏁 <b>Goal:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ Become a Full-Time Ethical Hacker<br/><br/> |
+| <br/><code><b>&gt; Identity</b></code><br/>• <b>Name:</b> Jayant Tyagi<br/>• <b>Role:</b> B.Tech CSE (IoT) \| RKGIT, Ghaziabad<br/>• <b>Focus:</b> Cybersecurity, AI &amp; Systems Engineering<br/>• <b>Specialization:</b> AI Agents, Security &amp; Automation<br/>• <b>Status:</b> Developer \| Builder \| Problem Solver<br/>• <b>Origin:</b> Uttar Pradesh, India<br/><br/><code><b>&gt; Philosophy</b></code><br/>💡 <em>"Exploring, Building and Securing a Better Digital World."</em> █<br/><br/> | <br/><code><b>&gt; Directives</b></code><br/>📖 <b>Learning:</b> &nbsp;→ Advanced Cybersecurity &amp; AI Engineering<br/>⚙️ <b>Building:</b> &nbsp;&nbsp;→ AI Agents, Security Frameworks &amp; Backend Systems<br/>📡 <b>Exploring:</b> → Cloud, Rust, Distributed Systems &amp; Automation<br/>🎯 <b>Preparing:</b> → Certifications, CTFs &amp; Engineering Challenges<br/><br/><code><b>&gt; Target</b></code><br/>🏁 <b>Goal:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ Engineer Intelligent &amp; Secure Technology<br/><br/> |
 
 ---
 
 ### `> tech_stack --visual`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,rust,linux,kali,docker,git,fastapi,gcp,mysql,vscode&perline=6&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,c,cpp,rust,java,linux,kali,docker,git,fastapi,gcp,mysql,firebase,react,nextjs,nodejs,vscode&perline=6&theme=dark" alt="Tech Stack" />
 </p>
 
 <p align="center">
   <a href="https://github.com/jayant-lang"><img src="https://img.shields.io/badge/Networking-Core%20Protocols-00ffcc?style=flat-square&logoColor=00ffcc&labelColor=0d1117" alt="Networking" /></a>
   <a href="https://github.com/jayant-lang"><img src="https://img.shields.io/badge/Web%20Security-OWASP%20%7C%20BurpSuite-ff0055?style=flat-square&logoColor=ff0055&labelColor=0d1117" alt="Web Security" /></a>
-  <a href="https://github.com/jayant-lang"><img src="https://img.shields.io/badge/IoT-Sensors%20%26%20Embedded-00e5ff?style=flat-square&logoColor=00e5ff&labelColor=0d1117" alt="IoT" /></a>
+  <a href="https://github.com/jayant-lang"><img src="https://img.shields.io/badge/AI%20Engineering-RAG%20%7C%20LLMs%20%7C%20Agents-00e5ff?style=flat-square&logoColor=00e5ff&labelColor=0d1117" alt="AI Engineering" /></a>
+  <a href="https://github.com/jayant-lang"><img src="https://img.shields.io/badge/Systems-Rust%20%7C%20Linux-9b59b6?style=flat-square&logoColor=9b59b6&labelColor=0d1117" alt="Systems" /></a>
 </p>
 
 ---
@@ -38,10 +40,14 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **🎙️ Jarvis** | RAG-based AI assistant with voice control and terminal integration. | `Python` `RAG` `AI` `Voice` |
-| **🛡️ Linux Patch Management** | Automated patch management system built in Rust for Linux environments. | `Rust` `Linux` `Security` |
-| **🗺️ OpenImpact** | Real-time geographic data visualization using GIS tools and OpenStreetMap. | `Python` `GIS` `Web` |
-| **🏆 Hackathon Builds** | Security challenges, rapid AI agent prototypes, and CTF challenges. | `Security` `IoT` `Innovation` |
+| **🛡️ Sentinel360** | Enterprise security detection and policy simulation framework. | `TypeScript` `Security` |
+| **🤖 ReflectAI** | Personal reflection intelligence platform powered by Gemini, Firebase and Cloud Run. | `TypeScript` `Gemini` `Firebase` |
+| **⚙️ RUST_AGENT** | Rust-based agent development project. | `Rust` `Systems` |
+| **📢 Ad Spend Autopilot** | Autonomous AI performance marketing operations platform built for the RocketRide Buildathon. | `TypeScript` `AI` `Automation` |
+| **🗺️ OpenImpact** | GIS-focused web application and user experience platform. | `HTML` `GIS` `Web` |
+| **🚀 RocketRide Server** | High-performance AI pipeline engine with a C++ core and Python-extensible nodes. | `C++` `Python` `AI` |
+| **🗄️ HydraDB** | Fast graph database designed for object storage. | `Rust` `Database` |
+| **🧠 Self-Driving Agents** | Exploration of autonomous agent architectures. | `TypeScript` `AI Agents` |
 
 ---
 
@@ -75,9 +81,9 @@
 ### `> find_me_online`
 
 <p align="center">
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Jayant_Tyagi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/jayant-tyagi-718416282/"><img src="https://img.shields.io/badge/LinkedIn-Jayant_Tyagi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/jayant-lang"><img src="https://img.shields.io/badge/GitHub-jayant--lang-00ffcc?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=0d1117" alt="GitHub" /></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Mail-Contact%20Me-ff0055?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:jayanttyagi1234@gmail.com"><img src="https://img.shields.io/badge/Mail-Contact%20Me-ff0055?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
